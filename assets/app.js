@@ -214,7 +214,16 @@ function populateFilterDropdowns(data) {
     });
 }
 
-function applyFilters() {
+// Added 'e' parameter to capture the specific dropdown the user interacted with 
+// so mobile and desktop fields can sync correctly before the map filters.
+function applyFilters(e) {
+    if (e && e.target) {
+        const val = e.target.value;
+        if (e.target.classList.contains('filter-type')) document.querySelectorAll('.filter-type').forEach(s => s.value = val);
+        if (e.target.classList.contains('filter-province')) document.querySelectorAll('.filter-province').forEach(s => s.value = val);
+        if (e.target.classList.contains('filter-district')) document.querySelectorAll('.filter-district').forEach(s => s.value = val);
+    }
+
     const type = document.querySelector('.filter-type').value;
     const province = document.querySelector('.filter-province').value;
     const district = document.querySelector('.filter-district').value;

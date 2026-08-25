@@ -114,7 +114,8 @@
         <div class="flex-1 flex flex-col md:flex-row md:space-x-4 relative min-h-0">
             <!-- SECTION 1: MAP -->
             <div id="tab-map" class="mobile-view-area active bg-slate-200 md:bg-transparent">
-                <div id="map" class="h-full w-full"></div>
+                <!-- Added relative z-10 below to contain map layer stacks within the mobile frame -->
+                <div id="map" class="h-full w-full relative z-10"></div>
             </div>
 
             <!-- SECTION 2: GRAPHS -->
