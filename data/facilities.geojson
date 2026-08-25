@@ -1,0 +1,93 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Parirenyatwa Group of Hospitals",
+        "amenity_type": "Hospital",
+        "province": "Harare",
+        "district": "Harare Urban"
+      },
+      "geometry": { "type": "Point", "coordinates": [31.0450, -17.8175] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Harare Central Hospital",
+        "amenity_type": "Hospital",
+        "province": "Harare",
+        "district": "Harare Urban"
+      },
+      "geometry": { "type": "Point", "coordinates": [31.0298, -17.8540] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Avondale Pharmacy",
+        "amenity_type": "Pharmacy",
+        "province": "Harare",
+        "district": "Harare Urban"
+      },
+      "geometry": { "type": "Point", "coordinates": [31.0375, -17.8012] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Mabvuku Polyclinic",
+        "amenity_type": "Clinic",
+        "province": "Harare",
+        "district": "Harare East"
+      },
+      "geometry": { "type": "Point", "coordinates": [31.1980, -17.8360] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Mpilo General Hospital",
+        "amenity_type": "Hospital",
+        "province": "Bulawayo",
+        "district": "Bulawayo Urban"
+      },
+      "geometry": { "type": "Point", "coordinates": [28.5750, -20.1360] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Rusape General Hospital",
+        "amenity_type": "Hospital",
+        "province": "Manicaland",
+        "district": "Makoni"
+      },
+      "geometry": { "type": "Point", "coordinates": [32.1245, -18.5333] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Headlands Rural Clinic",
+        "amenity_type": "Clinic",
+        "province": "Manicaland",
+        "district": "Makoni"
+      },
+      "geometry": { "type": "Point", "coordinates": [32.0510, -18.2780] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Nyazura Medical Pharmacy",
+        "amenity_type": "Pharmacy",
+        "province": "Manicaland",
+        "district": "Makoni"
+      },
+      "geometry": { "type": "Point", "coordinates": [32.1700, -18.7100] }
+    }
+  ]
+}
