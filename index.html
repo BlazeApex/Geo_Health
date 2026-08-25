@@ -18,8 +18,10 @@
         .pt-safe { padding-top: env(safe-area-inset-top); }
         
         #mobile-header { height: 65px; }
-        #mobile-nav { height: 70px; }
-        .mobile-view-area { position: absolute; top: 65px; bottom: 70px; left: 0; right: 0; overflow-y: auto; display: none; }
+        /* Lifted the nav bar 28px off the bottom */
+        #mobile-nav { height: 70px; bottom: 28px; } 
+        /* Adjusted the bottom bound of the map/views to 98px (70px nav + 28px text bar) */
+        .mobile-view-area { position: absolute; top: 65px; bottom: 98px; left: 0; right: 0; overflow-y: auto; display: none; }
         .mobile-view-area.active { display: block; }
         
         #tab-graphs.active { display: flex; flex-direction: column; overflow-y: auto; }
@@ -73,6 +75,10 @@
         </div>
         <div class="p-5 flex-grow overflow-y-auto space-y-6" id="desktop-controls">
             <!-- Controls injected via JS -->
+        </div>
+        <!-- Desktop Footer Info -->
+        <div class="p-3 bg-slate-950 border-t border-slate-800 text-center z-40">
+            <p class="text-[10px] text-slate-500 font-mono tracking-wide">HGISEO 200 (R234653E) Chimariro Edwin</p>
         </div>
     </aside>
 
@@ -144,7 +150,7 @@
     </main>
 
     <!-- ================= MOBILE BOTTOM NAVIGATION ================= -->
-    <nav id="mobile-nav" class="md:hidden w-full bg-white border-t border-slate-200 flex justify-around items-center z-40 absolute bottom-0 shadow-lg pb-safe">
+    <nav id="mobile-nav" class="md:hidden w-full bg-white border-t border-slate-200 flex justify-around items-center z-40 absolute shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
         <button onclick="switchTab('map')" id="btn-tab-map" class="nav-btn flex flex-col items-center justify-center w-full h-full text-blue-600">
             <i class="fa-solid fa-map-location-dot text-lg mb-1"></i><span class="text-[10px] font-bold">Map</span>
         </button>
@@ -158,6 +164,11 @@
             <i class="fa-solid fa-database text-lg mb-1"></i><span class="text-[10px] font-bold">Data</span>
         </button>
     </nav>
+    
+    <!-- ================= MOBILE FOOTER / WATERMARK ================= -->
+    <div class="md:hidden w-full bg-slate-100 text-slate-500 text-[9px] font-mono flex items-center justify-center z-40 absolute bottom-0 pb-safe" style="height: 28px;">
+        HGISEO 200 (R234653E) Chimariro Edwin
+    </div>
 
     <!-- Shared Controls Component -->
     <template id="filter-template">
